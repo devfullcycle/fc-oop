@@ -15,13 +15,20 @@ class CpfValueObject {
     }
 }
 
+enum UserStatus {
+    Active = "active",
+    Inactive = "inactive",
+    Suspended = "suspended"
+}
+
 class User {
     constructor(
         public id: string,
         public name: string,
         public email: string,
         public cpf: CpfValueObject,
-        public password: string
+        public password: string,
+        public status: UserStatus = UserStatus.Active,
     ) {}
 }
 
@@ -30,7 +37,8 @@ const user = new User(
     "John Doe",
     "john@example.com",
     new CpfValueObject("123.456.789-00"),
-    "password123"
+    "password123",
+    UserStatus.Suspended
 );
 
 export {}
