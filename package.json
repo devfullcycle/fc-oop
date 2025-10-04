@@ -1,0 +1,21 @@
+{
+  "name": "oo-na-pratica",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Carlos <carlos@fc.com>",
+  "type": "commonjs",
+  "main": "src/main.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
